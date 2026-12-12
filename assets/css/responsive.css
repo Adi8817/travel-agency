@@ -1,0 +1,112 @@
+/* ==========================================================================
+   Safarnama Journeys — responsive overrides
+   Breakpoints follow Bootstrap 5: xl 1200 · lg 992 · md 768 · sm 576
+   ========================================================================== */
+
+/* Below xl: collapsed navbar ----------------------------------------------- */
+@media (max-width: 1199.98px) {
+  .site-header .navbar,
+  .site-header.is-solid .navbar { height: auto; }
+  .site-header .navbar > .container-custom { min-height: 70px; flex-wrap: wrap; }
+  .site-header .navbar > .container-custom > .brand,
+  .site-header .navbar > .container-custom > .d-xl-none { height: 70px; }
+  .brand { margin-right: 0; }
+  .brand-logo { height: 42px; }
+  .hero-inner { padding-top: 110px; padding-bottom: 96px; }
+  .site-header .navbar-collapse {
+    flex-basis: 100%;
+    margin: 0 calc(var(--gutter) * -1);
+    padding: 0 var(--gutter);
+    background: var(--color-white);
+    border-top: 1px solid var(--color-border);
+    max-height: calc(100vh - 72px);
+    overflow-y: auto;
+  }
+  .site-header .navbar-nav { padding: 8px 0; }
+  .site-header .nav-item { border-bottom: 1px solid var(--color-line); }
+  .site-header .nav-link,
+  .site-header .nav-link:hover,
+  .site-header .nav-link.show {
+    justify-content: space-between;
+    padding: 16px 0 !important;
+    background: transparent;
+    border-radius: 0;
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 16px;
+  }
+  .site-header .nav-link::before { display: none; }
+  .site-header .nav-link.active { color: var(--color-secondary); }
+  .nav-chevron { font-size: 12px; color: var(--color-muted); }
+  .mega-menu { box-shadow: none; border-top: 0; }
+  .mega-menu .container-custom { padding: 0; }
+  .mega-inner { padding-top: 0; padding-bottom: 16px; }
+  .mega-label { margin-bottom: 8px; }
+}
+
+/* Large tablets and below -------------------------------------------------- */
+@media (max-width: 1299.98px) {
+  .lightbox-prev { left: 12px; }
+  .lightbox-next { right: 12px; }
+}
+
+@media (max-width: 1023.98px) {
+  .story { margin: 0; padding: 20px 12px; }
+  .section-title { font-size: 40px; }
+  .mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .india-intro { position: static; }
+  .t-col { flex-basis: 50%; }
+}
+
+@media (max-width: 991.98px) {
+  .search-submit { min-height: 54px; }
+}
+
+/* Small tablets -------------------------------------------------------------- */
+@media (max-width: 767.98px) {
+  .section-head { margin-bottom: 28px; }
+  .about-media { margin-bottom: 8px; }
+}
+
+@media (max-width: 699.98px) {
+  .t-col { flex-basis: 100%; }
+}
+
+/* Phones ----------------------------------------------------------------- */
+@media (max-width: 599.98px) {
+  .footer-credit { display: block; margin: 6px 0 0; padding: 0; border: 0; }
+  .section-title { font-size: 34px; }
+  .intl-card { flex-basis: 72vw; max-width: 280px; }
+  .lightbox-close { top: -56px; right: 8px; }
+  .lightbox-nav { width: 42px; height: 42px; }
+  .lightbox-caption { padding: 0 8px; }
+  .hero-location { left: 50%; transform: translateX(-50%); bottom: 52px; white-space: nowrap; }
+  .hero-indicators { right: 50%; transform: translateX(50%); bottom: 24px; }
+  .hero-indicators [data-bs-target] { width: 20px; }
+  .hero-indicators .active { width: 36px; }
+  .hero-title { font-size: clamp(36px, 10.4vw, 42px); }
+  .hero-eyebrow { font-size: 11.5px; letter-spacing: .14em; }
+  .hero-eyebrow::before, .hero-eyebrow::after { width: 18px; }
+  .mosaic { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 210px; }
+  .mosaic--gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 160px; }
+  .mosaic .span-c2, .mosaic .span-r2 { grid-column: auto; grid-row: auto; }
+  .mosaic--gallery .span-c2 { grid-column: span 2; }
+  .tile-name--lg { font-size: 26px; }
+  .pill-tabs .nav-link { padding: 10px 16px; font-size: 14px; }
+  .hero-actions .btn-pill { flex: 1 1 auto; }
+  .story { gap: 14px; }
+  .t-card { padding: 24px; }
+  .footer-legal { gap: 16px; }
+
+}
+
+@media (max-width: 399.98px) {
+  .pkg-actions { width: 100%; }
+  .pkg-actions .btn-pill { flex: 1; }
+  .mood-chip { padding: 0 16px; font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
